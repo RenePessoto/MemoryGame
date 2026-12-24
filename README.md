@@ -1,12 +1,11 @@
-**   JOGO DA MEMÓRIA**
+# Jogo da Memória
 
-exercício proposto em aula da DIO
+Exercício educacional proposto em aula da DIO, com tema inspirado na Liga da Justiça.
 
+## Créditos das imagens
 
-Tema: Liga da Justiça.
+A documentação original identifica Jenny Frison, Alex Ross, Ardian Syaf e Derrick Chew entre os artistas de referência. Os direitos das imagens pertencem aos respectivos titulares; este README não concede licença sobre elas.
 
-Imagens: Usei imagens de diversos artistas que admiro, tais como: Jenny Frison, Alex Ross, Ardian Syaf e Derrick Chew.
+## Estado
 
-Melhorias: ainda pensando em como acrescentar um contador de acertos e numero maximo de tentativas por rodada.
-
-
+Projeto de aprendizagem. Contador de acertos e limite de tentativas foram considerados como melhorias futuras.
